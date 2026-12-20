@@ -1,7 +1,7 @@
 # ByteTally Gizlilik Politikası / Privacy Policy
 
 **Geliştirici / Developer:** a0pia  
-**İletişim / Contact:** a00gamesstudios@gmail.com  
+**İletişim / Contact:** a00gamestudio@gmail.com  
 **Son güncelleme / Last updated:** 20 Aralık 2026 / December 20, 2026
 
 *English version below / İngilizce sürüm aşağıdadır.*
@@ -45,7 +45,7 @@ ByteTally çocuklara yönelik değildir ve çocuklardan veri toplamaz.
 Bu politikayı güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yayınlanır.
 
 ### 9. İletişim
-Sorular için: a00gamesstudios@gmail.com
+Sorular için: a00gamestudio@gmail.com
 
 ---
 
@@ -86,4 +86,4 @@ ByteTally is not directed at children and does not collect data from children.
 We may update this policy. The current version is always published on this page.
 
 ### 9. Contact
-Questions: a00gamesstudios@gmail.com
+Questions: a00gamestudio@gmail.com
